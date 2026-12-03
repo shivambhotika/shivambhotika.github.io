@@ -5,6 +5,12 @@ subtitle: side projects that occasionally escape into the wild
 
 ## Active Projects
 
+**[Shadow Grid India](https://shadow-grid-india.vercel.app/)**  
+An interactive look at how weather relates to electricity demand across India. It uses public grid reports and weather data to model state-level demand and explore patterns in historical shortages.
+
+**[Sitara](https://dearsitara.app/)**  
+A personal, Vedic-inspired space for connecting your sky to everyday life, with small daily promises and moments for reflection.
+
 **[Under The Hood](https://underthehood.up.railway.app/)**  
 Under The Hood tracks open-source tools by reading dependency files across 9,000+ real GitHub repositories. Instead of surveys or social chatter, it measures what teams actually install in production code, then surfaces signals on momentum, consolidation, top maintainers, and early enterprise adoption.
 
