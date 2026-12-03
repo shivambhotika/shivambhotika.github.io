@@ -11,9 +11,6 @@ An interactive look at how weather relates to electricity demand across India. I
 **[Sitara](https://dearsitara.app/)**  
 A personal, Vedic-inspired space for connecting your sky to everyday life, with small daily promises and moments for reflection.
 
-**[Under The Hood](https://underthehood.up.railway.app/)**  
-Under The Hood tracks open-source tools by reading dependency files across 9,000+ real GitHub repositories. Instead of surveys or social chatter, it measures what teams actually install in production code, then surfaces signals on momentum, consolidation, top maintainers, and early enterprise adoption.
-
 **[Show Me The DPI](https://showmethedpi.vercel.app/)**
 Show Me The DPI tracks realized VC/PE cash returns to LPs using public pension and endowment disclosures, supplemented by market data. The core metric is DPI (Distributed-to-Paid-In), with TVPI and IRR shown for context.
 
